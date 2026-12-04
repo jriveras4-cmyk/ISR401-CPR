@@ -1,0 +1,104 @@
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{csquotes}
+\usepackage{booktabs,tabularx,array,xurl}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\usepackage[backend=biber,style=ieee,sorting=none,maxbibnames=3]{biblatex}
+\addbibresource{referencias.bib}
+\DefineBibliographyStrings{spanish}{bibliography={Referencias}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\renewcommand{\arraystretch}{1.18}
+\urlstyle{same}
+
+\title{Elicitación y análisis de requisitos aplicados al PFC}
+\author{\IEEEauthorblockN{Rivera Suarez Jonathan Javier\\
+Cede\~no Avila Winston Damian\\
+Paca Pilataza Luis Alberto}
+\IEEEauthorblockA{Universidad T\'ecnica Estatal de Quevedo (UTEQ)\\
+Ingenier\'ia de Software, cuarto nivel --- ISR-401\\
+Pr\'actica experimental U2 --- GA-PE-02 - SUM}}
+
+\begin{document}
+\maketitle
+
+\section{Evidencias de elicitación}
+\subsection{Entrevista (E-01)}
+\subsubsection*{Guion aplicado}
+\subsubsection{Apertura}
+Buenas tardes. Soy Jonathan Rivera, estudiante de Software de la UTEQ.
+Esta entrevista es para conocer cómo trabaja el personal de la tienda y
+durará unos 10 minutos. ¿Me autoriza a grabar la conversación en audio?
+\begin{enumerate}
+\item ¿Cuál es su función en la tienda?
+\item ¿Cuánto tiempo lleva trabajando aquí?
+\end{enumerate}
+
+\subsubsection{Bloque 1: atención al cliente}
+\begin{enumerate}\setcounter{enumi}{2}
+\item ¿Cómo actúa cuando entra un cliente a la tienda?
+\item Cuénteme cómo les explica a los clientes los diferentes tipos de productos.
+\item Describa la última vez que un cliente le pidió algo difícil de encontrar.
+\end{enumerate}
+
+\subsubsection{Bloque 2: stock, precios y registro}
+\begin{enumerate}\setcounter{enumi}{5}
+\item ¿Cómo sabe usted si hay el producto?
+\item ¿Quién decide el precio de los productos?
+\item ¿Dónde anota o registra las ventas?
+\item ¿Qué pasa si un cliente quiere devolver un producto que ya compró?
+\end{enumerate}
+
+\subsubsection{Bloque 3: recomendaciones y dificultades}
+\begin{enumerate}\setcounter{enumi}{9}
+\item ¿Qué hace cuando un cliente pide un producto que no tienen?
+\item ¿Cómo decide qué producto ofrecer cuando no hay el que piden?
+\item ¿Qué es lo que más le quita tiempo durante una venta?
+\item ¿Qué situaciones le complican su trabajo?
+\end{enumerate}
+
+\subsubsection{Cierre}
+\begin{enumerate}\setcounter{enumi}{13}
+\item Si pudiera cambiar una cosa de cómo se hacen las ventas aquí, ¿qué cambiaría?
+\item ¿Hay algo que no le hayamos preguntado y que quiera contarnos?
+\end{enumerate}
+
+\subsubsection*{Resumen estructurado}
+
+\subsection{Observación (O-01)}
+
+\section{Requisitos candidatos}
+% Tipos: FR (funcional), NFR (no funcional), R y D segun la guia.
+% Fuente: E-01 (entrevista), O-01 (observacion).
+\begin{table*}[!ht]
+\centering\scriptsize
+\caption{Requisitos candidatos clasificados}
+\label{tab:requisitos}
+\begin{tabularx}{\textwidth}{@{}P{1.0cm}YP{1.0cm}P{1.2cm}@{}}
+\toprule
+ID & Requisito & Tipo & Fuente\\\midrule
+RQ-01 & & & \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\section{Partes interesadas}
+
+\section{Priorización MoSCoW}
+
+\section{Conflictos entre requisitos}
+
+\section*{Uso de inteligencia artificial}
+Se utilizó Claude (Anthropic), modelo Claude Opus 5.5, el 3 de diciembre de 2026,
+como apoyo para crear la estructura de carpetas, la plantilla vacía de este
+archivo, el \texttt{README.md}, la plantilla del manifiesto y para comprobar los
+datos de las referencias.
+% Agregar cada nuevo uso (herramienta, proposito) y como se verifico.
+
+\printbibliography
+\end{document}
