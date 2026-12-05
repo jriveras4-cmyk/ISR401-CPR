@@ -72,11 +72,14 @@ audio, para tener evidencia de lo realizado?
 
 \subsubsection*{Resumen estructurado}
 La entrevista (\texttt{E-01}) se realizó el viernes 4 de diciembre de 2026 con
-un asesor de ventas y atención en mostrador de Agromacon S.A. (con dos años de
-antigüedad en la empresa). Jonathan Rivera condujo la sesión, cuya grabación en
-audio duró 4 minutos con 49 segundos y contó con la autorización verbal del
-participante al inicio; los respaldos originales se resguardan en la carpeta
-institucional privada y se registran en \texttt{evidencias/\allowbreak manifiesto.md}.
+un asesor de ventas y atención en mostrador de ELECTRORIOS, con dos años de
+antigüedad en la empresa. Jonathan Rivera condujo la sesión. El consentimiento
+informado (\texttt{CI-01}) fue firmado antes de iniciar la grabación y el
+participante autorizó expresamente el registro de audio. El formulario indicó
+una duración estimada de aproximadamente 10 minutos para la entrevista; la
+duración del archivo de audio consignada en el manifiesto es de 4 minutos con
+50 segundos. Los respaldos originales se resguardan en la carpeta institucional
+privada y se registran en \texttt{evidencias/\allowbreak manifiesto.md}.
 
 \begin{itemize}
 \item \textbf{Rol y contexto:} atiende en mostrador, recomienda materiales de
@@ -109,6 +112,14 @@ mostrador o por WhatsApp, para que los clientes adelanten su lista.
 \end{itemize}
 
 \subsection{Observación (O-01)}
+El consentimiento informado (\texttt{CI-01}) y la guía de observación establecen
+una duración prevista de 20 a 30 minutos para observar el proceso de atención,
+después de la entrevista. Sin embargo, en la versión del repositorio revisada,
+la guía \texttt{evidencias/guia\_observacion.md} todavía no contiene fecha,
+horas de inicio y fin, duración ni registros de situaciones observadas. Por
+trazabilidad, este informe no presenta resultados de observación como hechos
+confirmados. La sección se completará cuando el equipo incorpore las notas
+reales de \texttt{O-01}.
 
 \section{Requisitos candidatos}
 % Tipos: FR (funcional), NFR (no funcional), R y D segun la guia.
@@ -126,17 +137,55 @@ RQ-01 & & & \\
 \end{table*}
 
 \section{Partes interesadas}
+La identificación inicial conserva los cinco interesados definidos en
+\texttt{GA-SUM-01}. La valoración de poder e interés es una estimación académica
+preliminar del equipo y no una clasificación aprobada por el establecimiento.
+La evidencia \texttt{E-01} permite contrastar directamente las actividades del
+vendedor; la referencia al bodeguero es indirecta, porque el entrevistado
+explicó que lo consulta para verificar existencias. Los demás interesados aún
+requieren consulta o validación específica.
+
+\begin{table*}[!ht]
+\centering\scriptsize
+\caption{Partes interesadas iniciales y estado de validación en GA-PE-02}
+\label{tab:partes-interesadas}
+\begin{tabularx}{\textwidth}{@{}P{2.0cm}YP{2.0cm}Y@{}}
+\toprule
+Interesado & Necesidad y rol propuesto & Poder / interés & Evidencia y estado de validación\\
+\midrule
+Gerencia & Control de ventas, precios y alcance. Cliente y aprobador. & Alto / alto & Identificado en GA-SUM-01. Sin entrevista directa en E-01; requiere validación con gerencia.\\
+Vendedor/a & Búsqueda de productos, asesoría, cotización y cierre de ventas. Usuario primario. & Medio / alto & E-01: entrevista directa a un asesor de ventas de ELECTRORIOS. Se documentan consulta de stock, facturación, proformas, devoluciones y atención al cliente.\\
+Encargado/a de inventario & Consistencia de existencias, verificación en bodega y devoluciones. Usuario y experto de dominio. & Medio / alto & E-01 lo menciona indirectamente: el asesor consulta al bodeguero cuando quedan pocas unidades. Falta entrevista o validación directa.\\
+Comprador/a & Información clara y sugerencias pertinentes. Interesado externo. & Bajo / alto & Identificado en GA-SUM-01. No hay entrevista directa a compradores ni registro de observación O-01 completo en el repositorio.\\
+Equipo de tecnología / soporte & Seguridad, operación y mantenibilidad. Desarrollador y soporte del producto. & Medio / medio & Rol propuesto en GA-SUM-01 para el proyecto. No corresponde a un puesto confirmado dentro de ELECTRORIOS; requiere precisar responsables.\\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\noindent La matriz de poder e interés se conserva como línea base de
+\texttt{GA-SUM-01}. Sus valoraciones deberán revisarse cuando se consulte a
+los interesados correspondientes. La entrevista E-01 no permite atribuir
+opiniones a gerencia, compradores ni al equipo tecnológico.
 
 \section{Priorización MoSCoW}
 
 \section{Conflictos entre requisitos}
 
 \section*{Uso de inteligencia artificial}
-Se utilizó Claude (Anthropic), modelo Claude Opus 5.5, el 3 de diciembre de 2026,
-como apoyo para crear la estructura de carpetas, la plantilla vacía de este
-archivo, el \texttt{README.md}, la plantilla del manifiesto y para comprobar los
-datos de las referencias.
-% Agregar cada nuevo uso (herramienta, proposito) y como se verifico.
+Se utilizaron herramientas de inteligencia artificial generativa únicamente
+como apoyo auxiliar para organizar la estructura documental, organizar la
+información, estructurar tablas, revisar la coherencia entre archivos y sugerir
+ajustes de redacción: Claude (Anthropic),
+el 3 de diciembre de 2026, y ChatGPT (OpenAI), el 5 de diciembre de 2026.
+
+La lectura de las guías y documentos de referencia, la visita al
+establecimiento, la aplicación del consentimiento, la entrevista, la obtención
+y custodia de evidencias, y las decisiones sobre el análisis corresponden al
+equipo. La observación solo se reportará cuando la guía \texttt{O-01} contenga
+los registros reales. La IA no se utilizó para generar respuestas del
+entrevistado, notas de campo, mediciones ni resultados de observación. Los
+integrantes revisaron manualmente la información y los apoyos de organización,
+estructura y redacción, y asumen la responsabilidad del contenido final.
 
 \printbibliography
 \end{document}
