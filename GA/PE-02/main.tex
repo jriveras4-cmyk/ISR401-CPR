@@ -115,15 +115,47 @@ grandes con un catálogo digital que muestre fotos y stock en tiempo real en
 mostrador o por WhatsApp, para que los clientes adelanten su lista.
 \end{itemize}
 
-\subsection{Observación (O-01)}
-El consentimiento informado (\texttt{CI-01}) y la guía de observación establecen
-una duración prevista de 20 a 30 minutos para observar el proceso de atención,
-después de la entrevista. No hubo visita presencial. En la versión del repositorio revisada,
-la guía \texttt{evidencias/guia\_observacion.md} todavía no contiene fecha,
-horas de inicio y fin, duración ni registros de situaciones observadas. Por
-trazabilidad, este informe no presenta resultados de observación como hechos
-confirmados. La sección se completará cuando el equipo incorpore las notas
-reales de \texttt{O-01}.
+\subsection{Análisis de documento (DOC-01)}
+Dado que no hubo visita presencial para completar la observación en local, se
+incorporó el análisis de un documento real enviado por el trabajador
+entrevistado después de la entrevista virtual del 4 de diciembre de 2026, con
+su autorización para utilizarlo como evidencia académica. Antes de archivarlo,
+se ocultaron el nombre del cliente y los datos de contacto visibles; la copia
+censurada (\texttt{Factura\_\allowbreak censurada.jpg}) se conserva en la
+carpeta privada del Drive institucional y no se publica en el repositorio,
+registrando su fecha y huella SHA-256 en \texttt{evidencias/\allowbreak manifiesto.md}.
+
+La fotografía corresponde a una proforma impresa de una sola hoja en formato
+comercial de AGROMACON S.A. (\textit{Construcción de Maquinaria
+Agroindustrial}), con numeración secuencial (\texttt{001-001-\ldots}), fecha de
+emisión del 4 de diciembre de 2026 y campos para R.U.C. y validez de la oferta
+en días. En su estructura se distinguen cuatro bloques principales:
+
+\begin{itemize}
+\item \textbf{Datos del cliente:} incluye campos para nombre del cliente,
+R.U.C./C.I., dirección, teléfono y correo electrónico. En el documento revisado
+figuraban el nombre (censurado en la copia) y la ciudad, mientras que
+R.U.C./C.I., teléfono y correo estaban sin llenar.
+\item \textbf{Detalle del pedido:} tabla con columnas de cantidad
+(\texttt{CANT.}), \texttt{DESCRIPCIÓN}, \texttt{P. UNITARIO} y
+\texttt{P. TOTAL}. El registro muestra una cotización de obra civil y
+estructura metálica consolidada en una sola línea (cantidad 1) mediante una
+lista con viñetas de trabajos y medidas (estructura metálica, cubierta, muros,
+paredes, losas, enlucido y oficina) asociadas a un único valor global, sin
+códigos de producto ni desglose unitario de materiales.
+\item \textbf{Condiciones de pago y totales:} casillas para marcar forma de
+pago (efectivo, transferencia o cheque), campos de anticipo, saldo y
+observaciones, y un cuadro de totales (subtotal, descuento, subtotal 0\,\%,
+impuestos y valor total) donde solo constaba el subtotal y varios casilleros
+quedaron en blanco.
+\item \textbf{Conformidad:} líneas al pie para firma autorizada de la empresa y
+recibido conforme del cliente.
+\end{itemize}
+
+Este registro confirma el uso de proformas para pedidos grandes descrito en
+\texttt{E-01} y evidencia que el formato actual no incluye códigos de
+artículos, desglose por ítem ni control de existencias, además de presentar
+campos administrativos incompletos.
 
 \section{Requisitos candidatos}
 % Tipos: FR (funcional), NFR (no funcional), R y D segun la guia.
@@ -200,9 +232,10 @@ opiniones a gerencia, compradores ni al equipo tecnológico.
 \section*{Uso de inteligencia artificial}
 Se utilizaron herramientas de inteligencia artificial generativa únicamente
 como apoyo auxiliar para organizar la estructura documental y la
-información, estructurar tablas, revisar la coherencia entre archivos y sugerir
-ajustes de redacción: Claude (Anthropic),
-el 3 de diciembre de 2026, y ChatGPT (OpenAI), el 5 de diciembre de 2026.
+información, estructurar tablas, corregir ortografía, puntuación y formato
+\LaTeX{}, revisar la coherencia entre archivos y sugerir ajustes de redacción:
+Claude (Anthropic), el 3 de diciembre de 2026; Gemini 4 (Google), entre el 3 y
+el 5 de diciembre de 2026; y ChatGPT (OpenAI), el 5 de diciembre de 2026.
 
 La lectura de las guías y documentos de referencia, la entrevista virtual, la gestión del consentimiento, la obtención
 y custodia de evidencias, y las decisiones sobre el análisis corresponden al
