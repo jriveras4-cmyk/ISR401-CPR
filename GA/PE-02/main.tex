@@ -193,7 +193,44 @@ Equipo de tecnología / soporte & Seguridad, operación y mantenibilidad. Desarr
 los interesados correspondientes. La entrevista E-01 no permite atribuir
 opiniones a gerencia, compradores ni al equipo tecnológico.
 
-\section{Priorización MoSCoW}
+\section{Priorización MoSCoW} 
+MoSCoW es una técnica que usamos para priorizar los requisitos obtenidos y
+decidir cuáles haremos primero y cuáles pueden esperar: Must (obligatorio),
+Should (importante), Could (deseable) y Won't (fuera de esta versión). La
+prioridad se asignó según lo que más le complica al vendedor en la entrevista
+E-01, que es confirmar el stock disponible.
+
+\begin{table*}[!ht]
+\centering\scriptsize
+\caption{Priorización MoSCoW de los requisitos candidatos}
+\label{tab:moscow}
+\begin{tabularx}{\textwidth}{@{}P{1.0cm}P{1.4cm}Y@{}}
+\toprule
+ID & Prioridad & Justificación\\\midrule
+RQ-01 & Must & Es la principal dificultad del asesor: hoy debe revisar percha o llamar al bodeguero para confirmar existencias (E-01).\\
+RQ-07 & Must & Es la mejora que el propio entrevistado propuso como prioritaria (E-01).\\
+RQ-09 & Must & Sin stock actualizado, el catálogo y la consulta de existencias pierden utilidad (E-01).\\
+RQ-11 & Must & El establecimiento ya emite facturas electrónicas; sin integración se duplicaría el registro de cada venta (E-01).\\
+RQ-14 & Must & En horas pico se cruzan los despachos; un sistema lento retrasaría la atención (E-01).\\
+RQ-15 & Must & Si el sistema falla durante la atención, el asesor no puede consultar stock ni registrar ventas.\\
+RQ-21 & Must & Si el sistema no es fácil de usar en mostrador, el asesor volverá a su libreta de pendientes (E-01).\\
+RQ-02 & Should & Hoy las proformas pendientes se anotan además en una libreta; centralizarlas evita perderlas (E-01).\\
+RQ-03 & Should & Las devoluciones son frecuentes y ya siguen un procedimiento definido con nota de crédito (E-01).\\
+RQ-13 & Should & La verificación del estado del producto es parte del procedimiento actual de devolución (E-01).\\
+RQ-16 & Should & Hoy el asesor ya sugiere alternativas de forma manual; la recomendación automática depende de contar antes con stock confiable (RQ-01, RQ-09).\\
+RQ-20 & Should & Evita ofrecer al cliente productos que no se pueden entregar (E-01).\\
+RQ-04 & Could & Hoy se resuelve registrando los datos del cliente y consultando al proveedor (E-01).\\
+RQ-05 & Could & Ayuda a explicar los productos, pero el asesor ya lo hace con su experiencia (E-01).\\
+RQ-06 & Could & Facilita la búsqueda cuando el cliente desconoce el nombre técnico, pero no bloquea la venta (E-01).\\
+RQ-10 & Could & Agiliza los pedidos grandes, pero depende de que el catálogo (RQ-07) esté en funcionamiento.\\
+RQ-12 & Could & Hoy la autorización se pide directamente al encargado; registrarla en el sistema puede esperar (E-01).\\
+RQ-17 & Could & Ahorra volver a digitar, pero la venta puede cerrarse con el procedimiento actual (E-01).\\
+RQ-18 & Could & Propuesta del equipo; complementa la proforma, pero no es crítica.\\
+RQ-19 & Could & Útil para obras grandes, que ya se gestionan con proformas (E-01).\\
+RQ-08 & Won't & El catálogo se usará primero en mostrador; el envío por WhatsApp se deja para una versión posterior.\\
+\bottomrule
+\end{tabularx}
+\end{table*}
 
 \section{Conflictos entre requisitos}
 
