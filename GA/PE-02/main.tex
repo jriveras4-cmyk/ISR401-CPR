@@ -158,8 +158,7 @@ artículos, desglose por ítem ni control de existencias, además de presentar
 campos administrativos incompletos.
 
 \section{Requisitos candidatos}
-% Tipos: FR (funcional), NFR (no funcional), R y D segun la guia.
-% Fuente: E-01 (entrevista), O-01 (observacion).
+Tipos: FR (funcional), NFR (no funcional), R (restricción) y D (requisito de dominio o regla del negocio). Fuentes: E-01 (entrevista) y Equipo (propuesta del equipo).
 \begin{table*}[!ht]
 \centering\scriptsize
 \caption{Requisitos candidatos clasificados}
@@ -177,9 +176,9 @@ RQ-07 & El sistema deberá ofrecer un catálogo digital con nombre, foto, precio
 RQ-08 & El sistema deberá permitir enviar el catálogo o una cotización al cliente por WhatsApp. & FR & E-01\\
 RQ-09 & El stock mostrado en el catálogo deberá actualizarse en tiempo real al registrarse cada venta o devolución. & NFR & E-01\\
 RQ-10 & El sistema deberá permitir que el cliente arme su lista de productos desde el catálogo y la envíe para cotizar antes de ir al local. & FR & E-01\\
-RQ-11 & El sistema deberá integrarse con el sistema de facturación electrónica que ya usa el establecimiento, sin reemplazarlo. & NFR & E-01\\
-RQ-12 & El sistema deberá exigir la autorización del encargado, con su usuario y clave, antes de registrar una devolución. & FR & E-01\\
-RQ-13 & El sistema deberá registrar, en cada devolución, la verificación de que el producto no está usado, dañado ni cortado. & FR & E-01\\
+RQ-11 & El sistema deberá integrarse con el sistema de facturación electrónica que ya usa el establecimiento, sin reemplazarlo. & R & E-01\\
+RQ-12 & Solo el encargado puede autorizar una devolución; el sistema deberá exigir su usuario y clave antes de registrarla. & D & E-01\\
+RQ-13 & Solo se aceptan devoluciones de productos que no estén usados, dañados ni cortados; el sistema deberá registrar esa verificación. & D & E-01\\
 RQ-14 & El sistema deberá responder a una búsqueda de producto en menos de 2 segundos, incluso en horas pico. & NFR & E-01\\
 RQ-15 & El sistema deberá funcionar sin caídas durante el horario de atención del establecimiento. & NFR & E-01\\
 RQ-16 & Cuando un producto no tenga stock, el sistema deberá sugerir productos equivalentes según sus características (material, medida y uso). & FR & E-01\\
