@@ -198,8 +198,9 @@ La identificación inicial conserva los cinco interesados definidos en
 preliminar del equipo y no una clasificación aprobada por el establecimiento.
 La evidencia \texttt{E-01} permite contrastar directamente las actividades del
 vendedor; la referencia al bodeguero es indirecta, porque el entrevistado
-explicó que lo consulta para verificar existencias. Los demás interesados aún
-requieren consulta o validación específica. ELECTRORIOS es el establecimiento
+explicó que lo consulta para verificar existencias. El documento \texttt{DOC-01} complementa la información sobre las proformas y
+los datos del cliente, pero no confirma las opiniones de otros interesados.
+Los demás interesados aún requieren consulta o validación específica. ELECTRORIOS es el establecimiento
 de referencia de \texttt{GA-SUM-01}; \texttt{E-01} recoge el testimonio de un
 trabajador de AGROMACON S.A. y no constituye validación directa de ELECTRORIOS.
 
@@ -214,7 +215,7 @@ Interesado & Necesidad y rol propuesto & Poder / interés & Evidencia y estado d
 Gerencia & Control de ventas, precios y alcance. Cliente y aprobador. & Alto / alto & Identificado en GA-SUM-01. Sin entrevista directa en E-01; requiere validación con gerencia.\\
 Vendedor/a & Búsqueda de productos, asesoría, cotización y cierre de ventas. Usuario primario. & Medio / alto & E-01: entrevista directa a un asesor de ventas de AGROMACON S.A. Se documentan consulta de stock, facturación, proformas, devoluciones y atención al cliente.\\
 Encargado/a de inventario & Consistencia de existencias, verificación en bodega y devoluciones. Usuario y experto de dominio. & Medio / alto & E-01 lo menciona indirectamente: el asesor consulta al bodeguero cuando quedan pocas unidades. Falta entrevista o validación directa.\\
-Comprador/a & Información clara y sugerencias pertinentes. Interesado externo. & Bajo / alto & Identificado en GA-SUM-01. No hay entrevista directa a compradores; la observación O-01 se reemplazó por el análisis de documento DOC-01.\\
+Comprador/a & Información clara y sugerencias pertinentes. Interesado externo. & Bajo / alto & Identificado en GA-SUM-01. Sin entrevista directa. DOC-01 muestra los campos de cliente y la conformidad de una proforma, no sus opiniones. No se realizó O-01.\\
 Equipo de tecnología / soporte & Seguridad, operación y mantenibilidad. Desarrollador y soporte del producto. & Medio / medio & Rol propuesto en GA-SUM-01 para el proyecto. No corresponde a un puesto confirmado dentro de AGROMACON S.A.; requiere precisar responsables.\\
 \bottomrule
 \end{tabularx}
@@ -265,22 +266,48 @@ RQ-08 & Won't & El catálogo se usará primero en mostrador; el envío por Whats
 \end{table*}
 
 \section{Conflictos entre requisitos}
+La tabla~\ref{tab:conflictos} presenta cinco tensiones de alcance, calidad
+y reglas del negocio, identificadas al comparar los requisitos y MoSCoW con
+\texttt{E-01} y \texttt{DOC-01}. Las soluciones son propuestas para revisión
+del equipo y validación con los interesados; no son acuerdos confirmados.
+No se realizó observación presencial (\texttt{O-01}).
+
+\begin{table*}[!ht]
+\centering\scriptsize
+\caption{Análisis de conflictos y propuestas de resolución}
+\label{tab:conflictos}
+\begin{tabularx}{\textwidth}{@{}P{1.65cm}YYP{2.8cm}@{}}
+\toprule
+ID y requisitos & Conflicto y fundamento & Resolución propuesta y justificación & Interesados para validar\\
+\midrule
+CF-01: RQ-01, RQ-09, RQ-14 & La actualización inmediata del stock puede aumentar el tiempo de respuesta si cada consulta espera al sistema de facturación. E-01 describe verificaciones en percha y bodega cuando quedan pocas unidades. Los tres requisitos son Must. & Mantener una consulta rápida de existencias, actualizar el saldo al confirmar la operación y mostrar su estado de actualización. No presentar un saldo desactualizado como confirmado. Verificar la consistencia y el límite de dos segundos con pruebas de carga. & Vendedor, inventario y equipo tecnológico.\\
+CF-02: RQ-02, RQ-19, RQ-09 & Si una proforma pendiente se trata como una venta, puede descontarse stock sin que el cliente haya confirmado el pedido. E-01 distingue proformas pendientes de ventas; DOC-01 muestra una cotización de obra con un importe global. & Separar los estados pendiente y confirmada. Una proforma no descontará existencias por sí sola; la venta confirmada actualizará el stock. Validar si el negocio necesita reservas y cómo gestionarlas. & Vendedor, inventario y gerencia.\\
+CF-03: RQ-03, RQ-12, RQ-13, RQ-09 & RQ-12 se priorizó como Could, pero establece una autorización obligatoria para devoluciones. RQ-03 y RQ-13 son Should; RQ-09 es Must. Permitir devoluciones sin autorización contradice la regla de negocio descrita en E-01. & Si se implementan devoluciones, incluir conjuntamente la autorización del encargado y la verificación del estado del producto. Actualizar existencias solo al completar una devolución aceptada, según su estado. Proponer revisar la prioridad de RQ-12 sin modificar unilateralmente la tabla MoSCoW. & Encargado, vendedor e inventario.\\
+CF-04: RQ-11, RQ-17 & Convertir una proforma directamente en factura podría duplicar el registro o sustituir el sistema de facturación existente. RQ-11 (Must) exige integrarse sin reemplazarlo; RQ-17 (Could) busca evitar la doble digitación. E-01 indica que ya se emiten facturas electrónicas. & Mantener el sistema de facturación como responsable de la emisión. La conversión de proforma deberá realizarse mediante una integración autorizada. Si no está disponible, posponer la automatización de RQ-17 y conservar la restricción RQ-11. & Gerencia, vendedor y equipo tecnológico.\\
+CF-05: RQ-16, RQ-20, RQ-05 & Una alternativa sugerida podría interpretarse como un reemplazo adecuado aunque no tenga stock o no cumpla las características técnicas. E-01 describe dificultades con medidas, calibres y nombres técnicos. & Mantener visible el estado no disponible del artículo original. Filtrar alternativas por existencias y características pertinentes; mostrar sus diferencias y solicitar la confirmación del vendedor antes de ofrecerlas como equivalentes. & Vendedor, inventario y comprador.\\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+Se propone mantener los requisitos Must sin omitir las reglas del negocio
+asociadas. CF-03 requiere revisar la prioridad de RQ-12 con el equipo.
+Las decisiones definitivas quedan sujetas a validación.
 
 \section*{Uso de inteligencia artificial}
-Se utilizaron herramientas de inteligencia artificial generativa únicamente
-como apoyo auxiliar para organizar la estructura documental y la
-información, estructurar tablas, corregir ortografía, puntuación y formato
-\LaTeX{}, revisar la coherencia entre archivos y sugerir ajustes de redacción:
-Claude (Anthropic), el 3 de diciembre de 2026; Gemini 4 (Google), entre el 3 y
-el 5 de diciembre de 2026; y ChatGPT (OpenAI), el 5 de diciembre de 2026.
+Se utilizaron herramientas de inteligencia artificial como apoyo para la
+revisión ortográfica, gramatical y de redacción, la organización y el formato
+\LaTeX{}, así como para la revisión de coherencia documental y la propuesta de
+análisis de conflictos entre requisitos. Las herramientas registradas por el
+equipo son Claude (Anthropic), el 3 de diciembre de 2026; Gemini (Google),
+entre el 3 y el 5 de diciembre de 2026; y ChatGPT (OpenAI), el 5 de diciembre
+de 2026.
 
-La lectura de las guías y documentos de referencia, la entrevista virtual, la gestión del consentimiento, la obtención
-y custodia de evidencias, y las decisiones sobre el análisis corresponden al
-equipo. La observación solo se reportará cuando la guía \texttt{O-01} contenga
-los registros reales. La IA no se utilizó para generar respuestas del
-entrevistado, notas de campo, mediciones ni resultados de observación. Los
-integrantes revisaron manualmente la información y los apoyos de organización,
-estructura y redacción, y asumen la responsabilidad del contenido final.
+La lectura de las fuentes, la entrevista virtual, la gestión del
+consentimiento y la obtención y custodia de las evidencias corresponden al
+equipo. La IA no se empleó para generar respuestas del entrevistado ni para
+fabricar evidencias, mediciones o registros de observación. Corresponde a los
+integrantes revisar manualmente las propuestas de análisis y asumir la
+responsabilidad por la veracidad y el contenido final del informe.
 
 \printbibliography
 \end{document}
