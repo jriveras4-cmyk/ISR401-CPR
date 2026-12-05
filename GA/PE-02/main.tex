@@ -29,7 +29,9 @@ Pr\'actica experimental U2 --- GA-PE-02 - SUM}}
 
 \section{Evidencias de elicitación}
 \subsection{Entrevista (E-01)}
-\subsubsection*{Guion aplicado}
+\subsubsection*{Guion previsto}
+El guion contemplaba la firma previa del consentimiento. En la ejecución, la
+autorización fue verbal al inicio del audio y la firma se obtuvo después.
 \subsubsection{Apertura}
 Buenas noches. Soy Jonathan Rivera, estudiante de Software de la UTEQ.
 Esta entrevista es para conocer cómo trabaja el personal de la tienda y
@@ -71,11 +73,13 @@ audio, para tener evidencia de lo realizado?
 \end{enumerate}
 
 \subsubsection*{Resumen estructurado}
-La entrevista (\texttt{E-01}) se realizó el viernes 4 de diciembre de 2026 con
-un asesor de ventas y atención en mostrador de ELECTRORIOS, con dos años de
-antigüedad en la empresa. Jonathan Rivera condujo la sesión. El consentimiento
-informado (\texttt{CI-01}) fue firmado antes de iniciar la grabación y el
-participante autorizó expresamente el registro de audio. El formulario indicó
+La entrevista (\texttt{E-01}) se realizó de forma virtual el viernes 4 de
+diciembre de 2026 con un asesor de ventas y atención en mostrador del área de
+ferretería eléctrica de AGROMACON S.A., con dos años de antigüedad en la
+empresa. Jonathan Rivera condujo la sesión. El participante autorizó
+verbalmente la grabación al inicio del audio y firmó después el formulario de
+consentimiento informado (\texttt{CI-01}), con fecha del 4 de diciembre de 2026
+según el manifiesto de evidencias. El formulario indicó
 una duración estimada de aproximadamente 10 minutos para la entrevista; la
 duración del archivo de audio consignada en el manifiesto es de 4 minutos con
 50 segundos. Los respaldos originales se resguardan en la carpeta institucional
@@ -114,7 +118,7 @@ mostrador o por WhatsApp, para que los clientes adelanten su lista.
 \subsection{Observación (O-01)}
 El consentimiento informado (\texttt{CI-01}) y la guía de observación establecen
 una duración prevista de 20 a 30 minutos para observar el proceso de atención,
-después de la entrevista. Sin embargo, en la versión del repositorio revisada,
+después de la entrevista. No hubo visita presencial. En la versión del repositorio revisada,
 la guía \texttt{evidencias/guia\_observacion.md} todavía no contiene fecha,
 horas de inicio y fin, duración ni registros de situaciones observadas. Por
 trazabilidad, este informe no presenta resultados de observación como hechos
@@ -136,11 +140,6 @@ RQ-02 & El sistema deberá registrar las proformas pendientes de confirmación y
 RQ-03 & El sistema deberá registrar las devoluciones asociadas a una factura y generar la nota de crédito. & FR & E-01\\
 RQ-04 & El sistema deberá registrar los pedidos de productos agotados con el contacto del cliente y la fecha estimada de llegada. & FR & E-01\\
 RQ-05 & El sistema deberá mostrar la ficha de cada producto con tipo, calibre, marca y uso. & FR & E-01\\
-RQ-06 & El sistema deberá permitir buscar productos por nombre común o descripción, además del nombre técnico. & FR & E-01\\
-RQ-07 & El sistema deberá ofrecer un catálogo digital con nombre, foto, precio, stock y descripción de cada producto (medida, calibre o pulgadas). & FR & E-01\\
-RQ-08 & El sistema deberá permitir enviar el catálogo o una cotización al cliente por WhatsApp. & FR & E-01\\
-RQ-09 & El stock mostrado en el catálogo deberá actualizarse en tiempo real al registrarse cada venta o devolución. & NFR & E-01\\
-RQ-10 & El sistema deberá permitir que el cliente arme su lista de productos desde el catálogo y la envíe para cotizar antes de ir al local. & FR & E-01\\
 \bottomrule
 \end{tabularx}
 \end{table*}
@@ -152,7 +151,9 @@ preliminar del equipo y no una clasificación aprobada por el establecimiento.
 La evidencia \texttt{E-01} permite contrastar directamente las actividades del
 vendedor; la referencia al bodeguero es indirecta, porque el entrevistado
 explicó que lo consulta para verificar existencias. Los demás interesados aún
-requieren consulta o validación específica.
+requieren consulta o validación específica. ELECTRORIOS es el establecimiento
+de referencia de \texttt{GA-SUM-01}; \texttt{E-01} recoge el testimonio de un
+trabajador de AGROMACON S.A. y no constituye validación directa de ELECTRORIOS.
 
 \begin{table*}[!ht]
 \centering\scriptsize
@@ -163,10 +164,10 @@ requieren consulta o validación específica.
 Interesado & Necesidad y rol propuesto & Poder / interés & Evidencia y estado de validación\\
 \midrule
 Gerencia & Control de ventas, precios y alcance. Cliente y aprobador. & Alto / alto & Identificado en GA-SUM-01. Sin entrevista directa en E-01; requiere validación con gerencia.\\
-Vendedor/a & Búsqueda de productos, asesoría, cotización y cierre de ventas. Usuario primario. & Medio / alto & E-01: entrevista directa a un asesor de ventas de ELECTRORIOS. Se documentan consulta de stock, facturación, proformas, devoluciones y atención al cliente.\\
+Vendedor/a & Búsqueda de productos, asesoría, cotización y cierre de ventas. Usuario primario. & Medio / alto & E-01: entrevista directa a un asesor de ventas de AGROMACON S.A. Se documentan consulta de stock, facturación, proformas, devoluciones y atención al cliente.\\
 Encargado/a de inventario & Consistencia de existencias, verificación en bodega y devoluciones. Usuario y experto de dominio. & Medio / alto & E-01 lo menciona indirectamente: el asesor consulta al bodeguero cuando quedan pocas unidades. Falta entrevista o validación directa.\\
 Comprador/a & Información clara y sugerencias pertinentes. Interesado externo. & Bajo / alto & Identificado en GA-SUM-01. No hay entrevista directa a compradores ni registro de observación O-01 completo en el repositorio.\\
-Equipo de tecnología / soporte & Seguridad, operación y mantenibilidad. Desarrollador y soporte del producto. & Medio / medio & Rol propuesto en GA-SUM-01 para el proyecto. No corresponde a un puesto confirmado dentro de ELECTRORIOS; requiere precisar responsables.\\
+Equipo de tecnología / soporte & Seguridad, operación y mantenibilidad. Desarrollador y soporte del producto. & Medio / medio & Rol propuesto en GA-SUM-01 para el proyecto. No corresponde a un puesto confirmado dentro de AGROMACON S.A.; requiere precisar responsables.\\
 \bottomrule
 \end{tabularx}
 \end{table*}
@@ -182,13 +183,12 @@ opiniones a gerencia, compradores ni al equipo tecnológico.
 
 \section*{Uso de inteligencia artificial}
 Se utilizaron herramientas de inteligencia artificial generativa únicamente
-como apoyo auxiliar para organizar la estructura documental, organizar la
+como apoyo auxiliar para organizar la estructura documental y la
 información, estructurar tablas, revisar la coherencia entre archivos y sugerir
 ajustes de redacción: Claude (Anthropic),
 el 3 de diciembre de 2026, y ChatGPT (OpenAI), el 5 de diciembre de 2026.
 
-La lectura de las guías y documentos de referencia, la visita al
-establecimiento, la aplicación del consentimiento, la entrevista, la obtención
+La lectura de las guías y documentos de referencia, la entrevista virtual, la gestión del consentimiento, la obtención
 y custodia de evidencias, y las decisiones sobre el análisis corresponden al
 equipo. La observación solo se reportará cuando la guía \texttt{O-01} contenga
 los registros reales. La IA no se utilizó para generar respuestas del
